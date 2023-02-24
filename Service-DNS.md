@@ -10,8 +10,8 @@ SOA (Start Of Authority) externe: Il va nous permettre à rediriger les requête
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-* A. BIND9</b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
-* B. PowerDNS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
+* A. BIND9 (Berkeley Internet Name Domain) </b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
+* B. PowerD NS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
 * C. DNSmasq</b>: C'est un serveur léger conçu pour fournir les services DNS,DHCP Bootstrap Protocol et TFTP(Trivial File Transfert Protocol)pour un petit réseau, voire pour un poste de travail.
 * D. Unbound</b>: C'est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc.,Nominet, et Kirei, il est distribué sus licence BSD
 
@@ -36,11 +36,7 @@ Suite à l'analyse des services DNS, dans notre groupe nous avons choisie d'util
 En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 est capable de faire le SOA et le Résolveur .  
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
-
-## Schéma réseau
-[Schéma réseau](https://user-images.githubusercontent.com/71372488/167289655-981803f3-fa77-4cd9-986b-1722ffeb57a8.png)
-## Eléments de configuration
-
+ 
 - [x] Installer Docker 
 - [x] Se connecter avec le compte Docker
 - [x] Créer un container Docker 
