@@ -11,7 +11,7 @@ SOA (Start Of Authority) externe: Il va nous permettre à rediriger les requête
 
 ## Descriptif des solutions possibles
 * A. BIND9 (Berkeley Internet Name Domain) </b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
-* B. PowerD NS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
+* B. PowerDNS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.)
 * C. DNSmasq</b>: C'est un serveur léger conçu pour fournir les services DNS,DHCP Bootstrap Protocol et TFTP(Trivial File Transfert Protocol)pour un petit réseau, voire pour un poste de travail.
 * D. Unbound</b>: C'est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc.,Nominet, et Kirei, il est distribué sus licence BSD
 
