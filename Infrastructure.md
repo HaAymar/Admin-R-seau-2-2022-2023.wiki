@@ -39,5 +39,4 @@ Dans notre cas et étant donner les ressources et service qui nous sont demander
 |---|---|---|---|---|
 | I | Solution cloud entreprise | Comité éditorial Infogene| Inconnu | [Lien vers le site](https://www.infogene.fr/actualite-blog-expert/solution-cloud-entreprise/ )|
 | II | Cloud VS VPS | Inconnu | 09 Déc 2021 |[Lien vers le site](https://oxacloud.tn/blog-posts/cloud-vs-vps/)|
-
-https://oxacloud.tn/blog-posts/cloud-vs-vps/
+| III | Qu'est ce qu'un VPS | [Ismail](https://www.hostinger.fr/tutoriels/author/ismail) | 27 Fév 2023 |[Lien vers le site](https://www.hostinger.fr/tutoriels/quest-ce-quun-vps)|
