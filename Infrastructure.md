@@ -25,13 +25,15 @@ Il peut être mis en place pour mieux gérer les données à caractère sensible
 - Evolutivité : Evolution de la solution cloud en fonction du besoin exacte du service.
 - Sécurité : cloud computing permet une sécurité en plus, aucune données stockées en local. Plus de soucis avec les vulnérabilités matériel.
 ### VPS 
-C'est le principe d'une machine virtuelle qui ce trouverais sur un hôte ou un hyperviseur. Le but est d'utilisé une partie de l'espace d'un serveur physique sous forme d'un serveur virtuel. 
+C'est le principe d'une machine virtuelle qui ce trouverais sur un hôte ou un hyperviseur. Le but est d'utilisé une partie de l'espace d'un serveur physique sous forme d'un serveur virtuel. Avec ce système, on "bloque une partie des ressources qui ne peuvent alors être utilisé que par nous ce qui garantis la quantité de ressource a notre disposition. Grave au VPS on obtiens les même droit que si on avait les serveur physique à disposition mais pour un coût réduit.
 #### Avantages 
 - Offre une grande liberté 
 - Accès a la gestion de tout les fichier et autre
 - Possibilité d'installer les programmes/logiciels souhaité
 - Fonctionne indépendamment des autres
 - Avec une bonne sécurité, ce qui ce trouve sur le VPS n'est accessible que par son/ses propriétaire.
+### Choix d'une solution
+Dans notre cas et étant donner les ressources et service qui nous sont demander d'implémenter dans le cadre du projet, nous avons choisi de partir sur un VPS pour héberger notre prototype d'infrastructure. Effectivement, le VPS nous offre une grande liberté dans les configuration qu'on veut lui apporter et une gestion correcte des d'un trafics d'utilisateur correcte du site web qui sera hébergé.
 ## Bibliographie 
 | Numéros | Nom | Auteurs | Date | Lien|
 |---|---|---|---|---|
