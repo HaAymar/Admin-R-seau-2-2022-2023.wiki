@@ -3,15 +3,39 @@
 ## Pour quoi faire ?
 Le but étant de placer notre infrastructure sur des serveurs cloud, ce qui reviens à héberger notre solution sur des serveur distant et à y accéder via internet. Plusieurs solution sont accessibles mais toute ne corresponde pas à nos besoin,
 
-## Quel solution cloud choisir ?
-### Cloud public
+## Quel solution choisir ? Cloud ou VPS
+### Cloud
+Il fournit un grand espace de stockage, de la puissance de calcul et des logiciels exécutables. Il ce trouve sur un réseau et est consultable par plusieurs personnes en même temps. Il est déployable et accessible partout dans le monde, plus économique il permet une optimisation des dépenses.
+#### Cloud public
 C'est une infrastructure reprenant différents environnement cloud réuni par un fournisseur pour un client. Il existe de nombreux grand fournisseurs de cloud public tel que : Microsoft Azure, Google Cloud, AWS pour n'en cité que quelques un.
-### Cloud privé
+#### Cloud privé
 C'est une solution de cloud utilisé par un groupe défini tel qu'une entreprise ou un groupe définis. Ses ressources sont dédié et l'hébergement peut aussi bien être gérer par l'entreprise sur son site de travail qu'à distance dans des datacenters.
-### Cloud hybride
+#### Cloud hybride
 C'est un mélange des deux précédents, une partie des ressources ce trouves en interne comme pour les privés et une autre est fournie directement par un fournisseur de service comme en public et connecter ensemble dans le réseaux. Un cloud est dit hybride dès qu'il y a la possibilité de déplacer les applications entre différents environnement qui reste connectés.
-### Multicloud
+#### Multicloud
 Il peut être mis en place pour mieux gérer les données à caractère sensible ou pour assurer une certaine redondance et facilité la récupération des donnée en cas de perte d'un service. Ils sont des plus en plus courant pour améliorer la sécurité et les performances.
-
+#### Comparatif 
+|  | Besoin | Sécurité | Coût |
+|---|---|---|---|
+| Public |- Grosse charge de travail<br>- Beaucoup de données<br>- Gros stockage<br>- Changement de service régulier |- Exposé aux failles de sécurité<br>- Responsabilité pour le client et le fournisseur|- Grilles tarifaires<br>- Peut couteux<br>- Simple à déployer|
+| Privé |- Données fortement sensible|- Le plus sécurisé<br>- Données en local<br>- Connexion derrière un pare-feu|- Couteux si la gestion est faite par l'entreprise|
+| Hybride |- Polyvalence<br>- Héberge tous types de données|- Prend les meilleurs des publics et privés<br>- Données sensible dans le privé<br>- Données peut sensible dans public donc plus accessible|- Economies de coûts<br>- L'imiter ce qui ce trouve en priver|
+#### Avantages 
+- Confort : Rapidité et gestion facile des données, moins de ressource utilisées.
+- Evolutivité : Evolution de la solution cloud en fonction du besoin exacte du service.
+- Sécurité : cloud computing permet une sécurité en plus, aucune données stockées en local. Plus de soucis avec les vulnérabilités matériel.
+### VPS 
+C'est le principe d'une machine virtuelle qui ce trouverais sur un hôte ou un hyperviseur. Le but est d'utilisé une partie de l'espace d'un serveur physique sous forme d'un serveur virtuel. 
+#### Avantages 
+- Offre une grande liberté 
+- Accès a la gestion de tout les fichier et autre
+- Possibilité d'installer les programmes/logiciels souhaité
+- Fonctionne indépendamment des autres
+- Avec une bonne sécurité, ce qui ce trouve sur le VPS n'est accessible que par son/ses propriétaire.
 ## Bibliographie 
-INFOGENE, Solution cloud entreprise, [En ligne] : https://www.infogene.fr/actualite-blog-expert/solution-cloud-entreprise/ 
+| Numéros | Nom | Auteurs | Date | Lien|
+|---|---|---|---|---|
+| I | Solution cloud entreprise | Comité éditorial Infogene| Inconnu | [Lien vers le site](https://www.infogene.fr/actualite-blog-expert/solution-cloud-entreprise/ )|
+| II | Cloud VS VPS | Inconnu | 09 Déc 2021 |[Lien vers le site](https://oxacloud.tn/blog-posts/cloud-vs-vps/)|
+
+https://oxacloud.tn/blog-posts/cloud-vs-vps/
