@@ -56,14 +56,14 @@ Du côté du serveur POP/IMAP nous avons choix d'utilisé le service Dovecot. Il
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Serveur SMTP Installer Postfix et l'implémenter 
-- [x] Serveur POP/IMAP Installer Dovecot et l'implémenter
-- [x] Installer le SpamAssassin
-- [x] Installer et creation de la Base de Donnée
-- [x] Creation d'adresse mail pour chacun des employé
-- [x] Configurer le serveur de consultation des boites mail
-- [x] Implémenter le service mail pour qu'il fonctionne en IPV6
-- [x] Configuration du FireWall
+- [] Serveur SMTP Installer Postfix et l'implémenter 
+- [] Serveur POP/IMAP Installer Dovecot et l'implémenter
+- [] Installer le SpamAssassin
+- [] Installer et creation de la Base de Donnée
+- [] Creation d'adresse mail pour chacun des employé
+- [] Configurer le serveur de consultation des boites mail
+- [] Implémenter le service mail pour qu'il fonctionne en IPV6
+- [] Configuration du FireWall
 
 ## Sources:
 
