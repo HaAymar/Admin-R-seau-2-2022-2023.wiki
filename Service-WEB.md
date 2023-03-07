@@ -3,13 +3,6 @@ Notre client, Mr Cooper, souhaiterait avoir 2 sites webs pour son entreprise.
 - Un site présentant les produits de l'entreprise : www.woodytoys.be 
 - Un site de vente réservé uniquement de vendeur à vendeur : b2b.woodytoys.be 
 - Un outil ERP Web uniquement accessible sur le réseau interne pour la gestion des clients, commandes, stocks et l'organisation de la production
-
-
-### Elément technique:<br> 
-Les besoins techniques devrait aboutir à un logiciel permettant :
-- de gérer plusieurs sites webs
-- d'interagir des APIs
-- d'interagir avec une base de données
   
 # Identification et comparaison des solutions possibles
 
