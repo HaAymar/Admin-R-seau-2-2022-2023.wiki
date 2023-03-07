@@ -43,9 +43,9 @@ Voici les étapes qu'il faudra suivre :
 
 - [ ] Installation d'Apache2 sur le serveur
 - [ ] Configurer Apache2 pour faire fonctionner un des 2 sites
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Faire du virtual hosting pour mettre les 2 sites web sur le même serveur
+- [ ] Chaque site web doit avoir ses fichiers de logs (dans des répertoires différents)
+- [ ] Tester l'accès aux sites webs
 
 ## Bibliographie
 https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/<br>
