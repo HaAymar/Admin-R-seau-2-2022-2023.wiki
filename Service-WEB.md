@@ -30,10 +30,15 @@ Notre client, Mr Cooper, souhaiterait avoir 2 sites webs pour son entreprise.
 ## Choix, descriptif précis et justification de la solution
 
 Au vue du comparatif ci-dessus, nous pouvons observer que les deux solutions sont viables malgré leurs différences.
+
 Tout d'abord, au niveau du support du système d'exploitation OS, Apache est complètement compatible pour Linux et Windows alors que Nginx ne l'est pas totalement pour Windows.
+
 Nginx est plus performant pour gérer du contenu statique mais ne peut pas gérer du contenu dynamique sur le serveur web tandis qu'Apache le fait mais est moins performant pour le contenu statique.
+
 Pour ce qui est des configurations, Apache permet des configurations additionnelles sur la base de répertoire via  .htaccess alors que Nginx ne permet aucune configuration additionnelle, ce qui, cependant augmente les performances. Apache est donc plus complet en terme de configuration mais moins performant en terme de rapidité.
+
 Apache et Nginx offrent tous les 2 une sécurité optimale, même si Nginx est plus avantageux en termes de sécurité, Apache assure la protection des menaces de piratages et autres menaces. De plus, il offre des astuces de configuration pour les attaques du style DoS, DDoS, http, ...
+
 Nous avons finalement choisi Apache comme serveur Web car celui-ci est open source, gratuit et très performant. La facilité de configuration et la facilité d'accès a la documentation grâce à sa popularité et sa stabilité/fiabilité.
 
 
