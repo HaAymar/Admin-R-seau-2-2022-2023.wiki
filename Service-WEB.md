@@ -42,7 +42,7 @@ Nous avons finalement choisi **Apache** comme serveur Web car celui-ci est open 
 Voici les étapes qu'il faudra suivre : 
 
 - [ ] Installation d'Apache2 sur le serveur
-- [ ] 
+- [ ] Configurer Apache2 pour faire fonctionner un des 2 sites
 - [ ] 
 - [ ] 
 - [ ] 
