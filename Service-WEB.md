@@ -22,11 +22,14 @@ Notre client, Mr Cooper, souhaiterait avoir 2 sites webs pour son entreprise.
 | Support       | Windows et Linux complet                                             | Linux complet / Peu compatible avec Windows                       |
 | Popularité    | Très populaire / installé par défaut sur certaine distribution Linux | Populaire / grande croissance                                     |
 | Documentation | Complète                                                             | Complète                                                          |
-| Perfs         | Performant mais dépendant du nombre de .htaccess                     | Léger et performant                                               |
+| Performance         | Prend en charge le contenu dynamique et statique                     | Prend en charge le contenu statique mais requiert un processus externe pour gérer le dynamique (PHP)                                               |
  
 
 
 ## Choix, descriptif précis et justification de la solution
+
+Au vue du comparatif ci-dessus, nous pouvons observer que les deux solutions sont viables malgré leurs différences. Nous avons finalement choisi Apache comme serveur Web car celui-ci est open source, gratuit et très performant. La facilité de configuration et la facilité d'accès a la documentation grâce à sa popularité et sa stabilité/fiabilité.
+Nginx est plus performant pour gérer du contenu statique mais ne peut pas gérer du contenu dynamique tandis qu'Apache le fait mais est moins performant pour le contenu statique.
 
 
 ## Bibliographie
