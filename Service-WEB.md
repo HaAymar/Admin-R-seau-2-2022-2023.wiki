@@ -43,8 +43,8 @@ Nous avons finalement choisi Apache comme serveur Web car celui-ci est open sour
 
 
 ## Bibliographie
-https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/
-http://guillaume-cortes.fr/serveur-nginx-debian-9/ 
-https://guillaume-cortes.fr/serveur-web-apache-debian-9/
-https://kinsta.com/fr/blog/nginx-vs-apache/
-https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
+https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/<br>
+http://guillaume-cortes.fr/serveur-nginx-debian-9/ <br>
+https://guillaume-cortes.fr/serveur-web-apache-debian-9/<br>
+https://kinsta.com/fr/blog/nginx-vs-apache/<br>
+https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/<br>
