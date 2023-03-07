@@ -37,6 +37,15 @@ Apache et Nginx offrent tous les 2 une sécurité optimale, même si Nginx est p
 
 Nous avons finalement choisi Apache comme serveur Web car celui-ci est open source, gratuit et très performant. La facilité de configuration et la facilité d'accès a la documentation grâce à sa popularité et sa stabilité/fiabilité.<br>
 
+## Eléments de configuration
+
+Pour installer la solution, voici les étapes qu'il faudra suivre : 
+
+- [ ] Installation d'Apache2 sur le serveur
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 
 ## Bibliographie
 https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/<br>
