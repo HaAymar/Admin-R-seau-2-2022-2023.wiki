@@ -6,7 +6,10 @@ Notre client, Mr Cooper, souhaiterait avoir 2 sites webs pour son entreprise.
 
 
 ### Elément technique:<br> 
-
+Les besoins techniques devrait aboutir à un logiciel permettant :
+- de gérer plusieurs sites webs
+- d'interagir des APIs
+- d'interagir avec une base de données
   
 # Identification et comparaison des solutions possibles
 
