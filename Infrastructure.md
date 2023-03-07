@@ -4,7 +4,7 @@
 Le but étant de placer notre infrastructure sur des serveurs en ligne, ce qui revient à héberger notre solution sur des serveurs distants et à y accéder via Internet. Plusieurs solutions sont accessibles, mais toute ne corresponde pas à nos besoins. On relève deux types de solution prédominante, les services cloud et les vps. 
 
 ## Quel solution choisir ? Cloud ou VPS
-### Cloud
+### Cloud (I,II)
 Il fournit un grand espace de stockage, de la puissance de calcul et des logiciels exécutables. Il se trouve sur un réseau et est consultable par plusieurs personnes en même temps. Il est déployable et accessible partout dans le monde, plus économique, il permet une optimisation des dépenses.
 #### Cloud public
 C'est une infrastructure reprenant différents environnements cloud réuni par un fournisseur pour un client. Il existe de nombreux grands fournisseurs de cloud public tel que : Microsoft Azure, Google Cloud, AWS pour n'en cité que quelques-uns.
@@ -24,7 +24,7 @@ Il peut être mis en place pour mieux gérer les données à caractère sensible
 - Confort : Rapidité et gestion facile des données, moins de ressource utilisées.
 - Evolutivité : Evolution de la solution cloud en fonction du besoin exacte du service.
 - Sécurité : cloud computing permet une sécurité en plus, aucune donnée stockée en local. Plus de soucis avec les vulnérabilités matériels.
-### VPS 
+### VPS (II, III)
 C'est le principe d'une machine virtuelle qui se trouverait sur un hôte ou un hyperviseur. Le but est d'utiliser une partie de l'espace d'un serveur physique sous forme d'un serveur virtuel. Avec ce système, on "bloque une partie des ressources qui ne peuvent alors être utilisé que par nous ce qui garantis la quantité de ressource a notre disposition. Grave aux VPS, on obtient les mêmes droits que si on avait les serveurs physiques à disposition, mais pour un coût réduit.
 #### Avantages 
 - Offre une grande liberté
