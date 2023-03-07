@@ -39,7 +39,7 @@ Nous avons finalement choisi **Apache** comme serveur Web car celui-ci est open 
 
 ## Eléments de configuration
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
+Voici les étapes qu'il faudra suivre : 
 
 - [ ] Installation d'Apache2 sur le serveur
 - [ ] 
