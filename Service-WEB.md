@@ -11,8 +11,8 @@ Notre client, Mr Cooper, souhaiterait avoir 2 sites webs pour son entreprise.
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- Apache : Apache est un logiciel de serveur web gratuit et open-source qui alimente environ 46% des sites web à travers le monde.
-- Ngnix :  C'est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme reverse proxy, cache HTTP, et load balancer.
+- Apache : Apache est un logiciel de serveur web gratuit et open-source qui alimente environ 46% des sites web à travers le monde. Il permet aux propriétaires de sites web de servir du contenu sur le web.
+- Ngnix :  C'est un serveur web open-source qui, depuis son succès initial en tant que serveur web, est maintenant aussi utilisé comme reverse proxy, cache HTTP, et load balancer. Ses racines sont dans l’optimisation des performances à l’échelle, NGINX surpasse souvent d’autres serveurs web populaires dans les tests de benchmarks, en particulier dans les situations avec un contenu statique et/ou des requêtes simultanées élevées
 
 ## Comparatif 
 
