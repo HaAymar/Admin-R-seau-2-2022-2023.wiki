@@ -101,7 +101,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
  
 9. https://doc.ubuntu-fr.org/postfix
 - Auteur et date : Ubuntu
--
+
 10. https://docs.rackspace.com/support/how-to/updating-apache-to-the-latest-version-in-linux/
 - Auteur et date : Jorge Garcia, le 02/12/2021
  
