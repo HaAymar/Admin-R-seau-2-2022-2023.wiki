@@ -34,6 +34,8 @@ C'est le principe d'une machine virtuelle qui se trouverait sur un hôte ou un h
 - Avec une bonne sécurité, ce qui se trouve sur les VPS n'est accessible que par son/ses propriétaire.
 ### Choix d'une solution
 Dans notre cas et étant donné les ressources et service qui nous sont demandé d'implémenter dans le cadre du projet, nous avons choisi de partir sur un VPS pour héberger notre prototype d'infrastructure. Effectivement, les VPS nous offrent une grande liberté dans les configurations qu'on veut lui apporter et une gestion correcte du trafic utilisateur du site web qui sera hébergé.
+### Structure en micro-services
+Sur notre solution Cloud VPS, nous avons prévu de travailler en découpant les différentes taches du projet avec une structure par micro-services. Pour ça, nous allons utiliser Docker pour créer des containers contenant les configurations de nos service. Nous allons créer un Dockerfile pour chaque container afin de l'initialiser et d'y ajouter les configurations créer au paravent.
 ## Bibliographie 
 | Numéros | Nom | Auteurs | Date | Lien|
 |---|---|---|---|---|
