@@ -1,0 +1,4 @@
+# Eléments à risque 
+- confidentialité des données : il faut faire attention à ce que les requêtes DNS et les réponses ne soient pas intercepté ou écouté par un tiers malveillant. Pour protéger la communication entre le client et le server on peut installer DoT (DNS over TLS) ou DoH (DNS over HTTPS).
+- intégrité des données : c'est un élément important à prendre en compte pour s'assurer de la conformité du contenu que ce soit un acte malveillant ou une manipulation des réponses DNS. Un mécanisme comme DNSSEC permet de s'assurer de la conformité du message.
+- Disponibilité du service : il est important d'assurer que le DNS reste accessible et donc il faut éviter les attaques DoS qui ont pour objectif de submerger un service de demandes dans le but de le rendre inaccessible. Pour s'en protéger, une bonne configuration d'un pare-feu peut limiter les risques.
