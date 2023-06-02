@@ -40,3 +40,10 @@
      * `dnssec-signzone -o mmes-4.ephec-ti.be -N INCREMENT -t -k mmes-4.ephec-ti.be.ksk.key mmes-4.ephec-ti.be mmes-4.ephec-ti.be.zsk.key`
   * et pour finir référencer ce fichier a la place de l'ancien dans le fichier de zone : 
      * `file"/etc/bind/mmes-4.ephec-ti.be.signed";`
+
+## bibliographie 
+
+#### NAMESHIELD, _3 attaques dns les plus connues_, [en ligne], https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
+#### AFNIC, _DNS types d'attaques et technique de sécurisation_, [en ligne] https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-sécurisation.pdf
+#### INFORMATIQUE MANIA, _les principaux type d'attaque dns et comment les empêché_, [en ligne], https://www.informatique-mania.com/securite/les-principaux-types-dattaques-dns-et-comment-les-empecherslug/
+#### APNIC, _how to deploying dnssec wirh bind and ubuntu server_, [en ligne], https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/
