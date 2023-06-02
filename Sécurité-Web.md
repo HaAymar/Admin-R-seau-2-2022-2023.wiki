@@ -108,3 +108,14 @@ Etant donnée que nos site ne comporte pas de formulaire on a donc aucune entré
 Ces attaques permettent à un utilisateur malveillant d'éxécuter des actions à l'aide des identifiants d'un autre utilisateur sans que cet uilisateur ne soit informé ou consentant.
 
 D'autre attaque comme le clickjacking ou encore le déni de service sont des menaces qui n'ont pas encore été couvert mais qui doivent être pris en considération.
+
+# Bibliographie
+
+1. https://developer.mozilla.org/fr/docs/Learn/Server-side/First_steps/Website_security#falsification_de_requ%C3%AAte_inter-sites_csrf
+2. https://www.ssi.gouv.fr/uploads/2015/03/NP_Guide_DDoS.pdf
+3. https://www.ovhcloud.com/fr/security/anti-ddos/ddos-definition/#:~:text=Une%20attaque%20par%20d%C3%A9ni%20de,la%20concurrence%20ou%20le%20profit
+4. https://owasp.org/www-community/attacks/xss/#:~:text=Overview,to%20a%20different%20end%20user
+5. https://www.cnil.fr/fr/definition/injection-sql#:~:text=L'injection%20SQL%20est%20une,les%20envoyer%20au%20serveur%20web
+6. https://le-guide-du-secops.fr/2022/01/26/failles-xss-theorie-pratique-et-contre-mesures/#IV_Contres-mesures
+7. https://www.leblogduhacker.fr/se-proteger-de-l-injection-sql/
+ 
