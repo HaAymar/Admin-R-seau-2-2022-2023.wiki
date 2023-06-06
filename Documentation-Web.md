@@ -8,6 +8,7 @@ Ils ont organisés de la manière suivante :
 - Le fichier sites-enabled contient les liens symbolyques vers les configurations, dans site-available, des sites activés <br>
 #### Dans le fichier "Sites-available" 
 Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serveur  
+
 - www.conf : qui est le serveur virtuel des clients disponible sur [www.mmes-4.ephec-ti.be](https://www.mmes-4.ephec-ti.be)
 - b2b.conf : qui est le serveur B2B disponible sur [b2b.mmes-4.ephec-ti.be](https://b2b.mmes-4.ephec-ti.be)
 
@@ -15,15 +16,15 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 ```
  <VirtualHost *:80>
         ServerAdmin aymar@students.ephec.be
-        ServerName b2b.l1-4.ephec-ti.be
-        DocumentRoot /var/www/B2B/
+        ServerName b2b.mmes-4.ephec-ti.be
+        DocumentRoot /var/www/b2b/
 
     <Directory />
         Options FollowSymLinks
         AllowOverride all
     </Directory>
 
-    <Directory /var/www/B2B/>
+    <Directory /var/www/b2b/>
 
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
@@ -41,15 +42,15 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 ```
 <VirtualHost *:80>
         ServerAdmin aymar@students.ephec.be
-        ServerName www.l1-4.ephec-ti.be
-        DocumentRoot /var/www/html
+        ServerName www.mmes-4.ephec-ti.be
+        DocumentRoot /var/www/html/
 
     <Directory />
         Options FollowSymLinks
         AllowOverride all
     </Directory>
 
-    <Directory /var/www/>
+    <Directory /var/www/html/>
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
         Order allow,deny
@@ -64,7 +65,7 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 | commandes  | Description  |
 |------------|--------------|
 | ```VirtualHost *:80``` | Les connexions sont permises sur n'importe quelle adresse IP serveur (*) sur le port 80. |
-| ```ServerName``` | C'est nom de notre domaine qui est b2b.l1-4.ephec-ti.be et www.l1-4.ephec-ti.be
+| ```ServerName``` | C'est nom de notre domaine qui est b2b.mmes-4.ephec-ti.be et www.mmes-4.ephec-ti.be
 | ```DocumentRoot``` | C'est la directive d'où se trouve notre site |
 | ```Directory``` | spécification des règles du répertoire |
 | ```AllowOverride all``` | Il est possible d'inclure une configuration personnalisée via un fichier .htaccess. |
@@ -122,7 +123,7 @@ docker exec -it web_container /bin/bash
 
 2. Déplacer vous dans le dossier /var/www/html et copier les nouveau fichier de la page
 ```
-cd /var/www/B2B
+cd /var/www/b2b/
 cp new_file.html
 ```
 
