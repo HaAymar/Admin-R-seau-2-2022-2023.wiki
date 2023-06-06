@@ -36,7 +36,17 @@ C'est une technique permettant d'injecter du code de type SQL  langage utilisés
 - [Injection SQL](https://www.cnil.fr/fr/definition/injection-sql#:~:text=L'injection%20SQL%20est%20une,les%20envoyer%20au%20serveur%20web.)
 ## Classement des menaces en fonction du risque 
 dfghjkl
+## Classement des menaces en fonction des risques
 
+|               | Apache                                                               | Nginx                                                             |
+|---------------|----------------------------------------------------------------------|-------------------------------------------------------------------|
+| Configuration | Très facile                                                          | Facile en surface mais complexe si l'on veut intégrer des modules |
+| Support       | Windows et Linux complet                                             | Linux complet / Peu compatible avec Windows                       |
+| Popularité    | Très populaire / installé par défaut sur certaine distribution Linux | Populaire / grande croissance                                     |
+| Documentation | Complète                                                             | Complète                                                          |
+| Performance         | Performant mais dépendant du nombre de .htaccess                     | Léger et performant                                               |
+| Flexibilité         | Prend en charge le contenu dynamique et statique                     | Prend en charge le contenu statique mais requiert un processus externe pour gérer le dynamique (PHP)                                               |
+ 
 ## Contre-mesures contrant les risques identifiés
 - ### Beast
 
