@@ -38,12 +38,12 @@ C'est une technique permettant d'injecter du code de type SQL  langage utilisés
 dfghjkl
 ## Classement des menaces en fonction des risques
 
-|     Menace          | Probabilité impact            | Estimation du risque  |  Contre mésure                                                         |
+|     Menace          | Probabilité | impact            | Estimation du risque  |  Contre mésure                                                         |
 |---------------|-------------------------------------|-----------------------|-----------------|
-| Beast |     |   |  |
-| DDoS |   Forte  |   |  |
-| XSS |  Moyenne   |   |  |
-| Injection SQL|  Faible   |   |  |
+| Beast |  Moyenne   | Fort  | Elevé | Effectuer des mises à jour régulière des protocoles de sécurité |
+| DDoS |   Forte  | Fort  | Fort |  Mettre en place d'un système de détection et de filtrage du trafic malveillant |
+| XSS |  Moyen   |  Moyen | Moyen  | Filtrer correctement toutes les entrées utilisateur afin d'empêcher l'exécution de code malveillant.|
+| Injection SQL|  Faible   | Moyen  | Faible  | Mettre en place une vérification des données avec des expréssions régulières. |
  
 ## Contre-mesures contrant les risques identifiés
 - ### Beast
