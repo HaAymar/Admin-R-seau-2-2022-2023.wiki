@@ -272,8 +272,4 @@ On trouve dans ce repertoire les fichiers:
 
 - Procédure de test 2 : Taper la commande ```ping www.mmes-4.ephec-ti.be``` pour tester si on arrive à joindre la service.  Si résultat ```La requête Ping n’a pas pu trouver l’hôte www.mmes-4.ephec-ti.be. Vérifiez le nom et essayez à nouveau.``` s'affiche dans le terminal c'est qu'il n'arrive pas à trouver le nom du hôte : Le problème vient dans les fichiers de configuration, sinon, le problème ailleurs.  
 
-## Erreurs fréquentes
-
-
-- Les fichiers de configuration des pages ne sont pas configurés correctement. => La page requise n'apparaît pas.
-- Oublier de préciser le dossier dans lequel sont situés les fichiers HTML d'un site particulier => affiche la page HTML par défaut qui n'est pas celle que vous voulez.
+ 
