@@ -1,4 +1,10 @@
-## Identification des risques
+## Identification des biens à protéger
+
+- <b>Les données utilisateur</b>: Les informations personnelles des utilisateurs, telles que les noms, adresses, identifiants, mots de passe, etc., doivent être protégées contre tout accès non autorisé. Cela peut être réalisé en utilisant des protocoles de cryptage, en appliquant des bonnes pratiques de gestion des mots de passe et en mettant en place des mesures de sécurité telles que l'authentification à deux facteurs.
+
+- <b>L'infrastructure technique</b> : Les serveurs, les bases de données, les réseaux et autres composants de l'infrastructure technique doivent être sécurisés. Cela implique de mettre en place des pare-feu, des systèmes de détection d'intrusion, des mécanismes de surveillance en temps réel et de maintenir les logiciels et les systèmes à jour pour éviter les vulnérabilités connues.
+
+- <b>Les données sensibles de l'entreprise</b> : Si le service web traite des données sensibles de l'entreprise, comme des secrets commerciaux, des plans, des informations financières, il est crucial de les protéger contre les fuites ou les accès non autorisés. Cela peut être fait en utilisant des systèmes de gestion des accès et en limitant les autorisations en fonction des rôles et des responsabilités.
 
 - ### Beast
 
