@@ -38,14 +38,10 @@ C'est une technique permettant d'injecter du code de type SQL  langage utilisés
 dfghjkl
 ## Classement des menaces en fonction des risques
 
-|     Menace          | Probabilité impact                                                               | Estimation du risque  |  Contre mésure                                                         |
-|---------------|----------------------------------------------------------------------|-------------------------------------------------------------------|
-| Configuration | Très facile                                                          | Facile en surface mais complexe si l'on veut intégrer des modules |
-| Support       | Windows et Linux complet                                             | Linux complet / Peu compatible avec Windows                       |
-| Popularité    | Très populaire / installé par défaut sur certaine distribution Linux | Populaire / grande croissance                                     |
-| Documentation | Complète                                                             | Complète                                                          |
-| Performance         | Performant mais dépendant du nombre de .htaccess                     | Léger et performant                                               |
-| Flexibilité         | Prend en charge le contenu dynamique et statique                     | Prend en charge le contenu statique mais requiert un processus externe pour gérer le dynamique (PHP)                                               |
+|     Menace          | Probabilité impact            | Estimation du risque  |  Contre mésure                                                         |
+|---------------|-------------------------------------|-----------------------|-----------------|
+|  |     |   |  |
+ 
  
 ## Contre-mesures contrant les risques identifiés
 - ### Beast
