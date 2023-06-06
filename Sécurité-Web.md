@@ -6,6 +6,8 @@
 
 - <b>Les données sensibles de l'entreprise</b> : Si le service web traite des données sensibles de l'entreprise, comme des secrets commerciaux, des plans, des informations financières, il est crucial de les protéger contre les fuites ou les accès non autorisés. Cela peut être fait en utilisant des systèmes de gestion des accès et en limitant les autorisations en fonction des rôles et des responsabilités.
 
+## Identification des risques possible
+
 - ### Beast
 
 Cette attaque profite d'une faille dans le protocole SSL 3.0, permettant à l'attaquant de saisir et décrypter les cookies HTTPS sur le navigateur d'un utilisateur de ce fait il peut détourner la session de la victime. C'est attaque est généralement réalisé par le chargement d'un code javascript BEAST dans le navigateur de la victime bien que particulièrement difficile à exécuter.
