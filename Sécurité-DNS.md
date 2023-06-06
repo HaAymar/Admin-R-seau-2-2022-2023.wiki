@@ -98,7 +98,7 @@ Ces étapes étaient déjà présentes dans la documentation DNS sauf que il est
 #### AFNIC, _DNS types d'attaques et technique de sécurisation_, [en ligne] https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-sécurisation.pdf
 #### INFORMATIQUE MANIA, _les principaux type d'attaque dns et comment les empêché_, [en ligne], https://www.informatique-mania.com/securite/les-principaux-types-dattaques-dns-et-comment-les-empecherslug/
 #### APNIC, _how to deploying dnssec wirh bind and ubuntu server_, [en ligne], https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/
-#### [ID Spoofing wikipedia](https://en.wikipedia.org/wiki/Spoofing_attack) consulté le 9/5/23
+#### [ID Spoofing wikipedia](https://en.wikipedia.org/wiki/Spoofing_attack)
 #### [DNSSec-aware resolver](https://csrc.nist.gov/glossary/term/dnssec_aware_resolver#:~:text=An%20entity%20acting%20in%20the,is%20incapable%20of%20performing%20validation.) 
 #### [DNS over TLS vs. DNS over HTTPS | Secure DNS](https://www.cloudflare.com/fr-fr/learning/dns/dns-over-tls/)
 #### [What is DNS filtering? | Secure DNS servers](https://www.cloudflare.com/fr-fr/learning/access-management/what-is-dns-filtering/)
