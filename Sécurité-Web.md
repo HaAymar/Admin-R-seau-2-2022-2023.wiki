@@ -40,8 +40,10 @@ dfghjkl
 
 |     Menace          | Probabilité impact            | Estimation du risque  |  Contre mésure                                                         |
 |---------------|-------------------------------------|-----------------------|-----------------|
-|  |     |   |  |
- 
+| Beast |     |   |  |
+| DDoS |     |   |  |
+| XSS |     |   |  |
+| Injection SQL|     |   |  |
  
 ## Contre-mesures contrant les risques identifiés
 - ### Beast
