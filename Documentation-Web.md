@@ -8,8 +8,8 @@ Ils ont organisés de la manière suivante :
 - Le fichier sites-enabled contient les liens symbolyques vers les configurations, dans site-available, des sites activés <br>
 #### Dans le fichier "Sites-available" 
 Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serveur  
-- www.conf : qui est le serveur virtuel des clients disponible sur [www.l1-4.ephec-ti.be](https://www.l1-4.ephec-ti.be)
-- b2b.conf : qui est le serveur B2B disponible sur [b2b.ephec-ti.be](https://b2b.ephec-ti.be)
+- www.conf : qui est le serveur virtuel des clients disponible sur [www.mmes-4.ephec-ti.be](https://www.mmes-4.ephec-ti.be)
+- b2b.conf : qui est le serveur B2B disponible sur [b2b.mmes-4.ephec-ti.be](https://b2b.mmes-4.ephec-ti.be)
 
 #### b2b.conf
 ```
