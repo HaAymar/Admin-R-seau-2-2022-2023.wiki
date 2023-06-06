@@ -4,7 +4,7 @@
 
 - <b>L'infrastructure technique</b> : Les serveurs, les bases de données, les réseaux et autres composants de l'infrastructure technique doivent être sécurisés. Cela implique de mettre en place des pare-feu, des systèmes de détection d'intrusion, des mécanismes de surveillance en temps réel et de maintenir les logiciels et les systèmes à jour pour éviter les vulnérabilités connues.
 
-- <b>Les données sensibles de l'entreprise et utilisateurs</b> : Si le service web traite des données sensibles de l'entreprise et les utilisateurs, il est crucial de les protéger contre les fuites ou les accès non autorisés. Cela peut être fait en utilisant des systèmes de gestion des accès et en limitant les autorisations en fonction des rôles et des responsabilités.
+- <b>Les données sensibles de l'entreprise woodytoys et utilisateurs</b> : Si le service web traite des données sensibles de l'entreprise et les utilisateurs, il est crucial de les protéger contre les fuites ou les accès non autorisés. Cela peut être fait en utilisant des systèmes de gestion des accès et en limitant les autorisations en fonction des rôles et des responsabilités.
 
 ## Identification des risques possible
 
